@@ -524,6 +524,10 @@
 - **내가 쓴 글 모아 보기:** 로그인한 사용자가 작성한 게시글만 별도로 조회하는 기능 구현
 - **전체 테스트:** 비로그인 목록 조회 → 글쓰기 → 수정 → 다른 사용자의 글 수정 시 403 확인 → 관리자 삭제 순서로 테스트
 
+<img width="1914" height="1111" alt="image" src="https://github.com/user-attachments/assets/86ce2687-f7b4-48de-b001-bd2bbce34a5d" />
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/0816f742-bccd-4cef-8d8c-f941b93c050d" />
+<img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/b2d50e25-6dd6-4979-9264-07dee580a307" />
+
 ---
 
 ### 📌 10주차: 게시판 페이징, 검색 및 댓글 기능 구현
@@ -566,6 +570,10 @@
 - **작성자 검색:** 작성자 정보를 기준으로 게시글 검색 기능 추가
 - **검색 및 페이징 연동:** 검색 결과에 페이징 기능 적용
 - **최종 점검:** 게시글 목록, 검색, 댓글 작성 및 삭제 기능 정상 작동 확인
+
+<img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/a678d5fc-2fd5-43d5-a4bf-09fe0a63e4f5" />
+<img width="1919" height="1028" alt="image" src="https://github.com/user-attachments/assets/5a92db03-2517-4048-a6d8-91ce6863ce60" />
+<img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/e81aed49-8407-46ed-bfee-e53069a4070d" />
 
 ---
 
@@ -613,6 +621,10 @@
 - **포스터 파일 삭제:** 신청자가 없는 모집글 삭제 시 연결된 포스터 파일도 함께 삭제
 - **삭제 오류 처리:** 외래 키(FK) 제약 조건으로 발생하는 오류를 안내 메시지로 처리
 - **최종 테스트:** 신청 취소 → 신청자가 있는 모집글 삭제 제한 → 신청자가 없는 모집글 삭제 및 포스터 파일 정리 확인
+
+<img width="1919" height="1032" alt="image" src="https://github.com/user-attachments/assets/948806a6-bcd4-47ed-a46e-35e2a0c0ca1d" />
+<img width="1916" height="1023" alt="image" src="https://github.com/user-attachments/assets/3d498858-323d-4d3e-8de9-d68fb3700957" />
+<img width="1919" height="711" alt="image" src="https://github.com/user-attachments/assets/74290b65-b08f-4924-98d1-5214804b5e2a" />
 
 ---
 
