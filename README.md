@@ -671,3 +671,5 @@
 - **댓글 알림:** 댓글 작성 시 관련 사용자에게 알림을 전달하는 기능 확장
 - **실시간 테스트:** 신청 취소 → 모집 상태 변경 → 작성자 화면 알림 표시 확인
 - **Git 연동:** `pom.xml` 및 `static/js` 폴더의 JavaScript 파일을 포함하여 WebSocket 관련 소스코드 업로드
+
+<img width="1917" height="1106" alt="image" src="https://github.com/user-attachments/assets/a4a40aa9-5054-492f-9c11-094e21054c66" />
